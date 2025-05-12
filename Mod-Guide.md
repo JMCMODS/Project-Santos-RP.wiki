@@ -76,4 +76,4 @@ NEW WAYS TO EARN MONEY
 * Uber/Taxi: Take on passengers, drive them to their destinations, and earn money as you explore the city.
 * Gas Delivery: Deliver fuel across the map, earning cash with every drop-off.
 * Drug Dealing: Buy, sell, and transport illegal substances, with a working stash house, reputation, and heat system that keeps you on your toes.
-* Dumpster Diving: Scour the city for hidden loot and valuable goods by diving into dumpsters and trash bins.
+* Dumpster Diving: Scout the city for hidden loot and valuable goods by diving into dumpsters and trash bins.
