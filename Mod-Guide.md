@@ -7,7 +7,8 @@ each traffic violation the player commits and gets caught with has it own
 corresponding fine price attached to it, You can have a max of 5 violations on your record
 before the police will take away your driving license, when asked to pull over by the police
 you have 2 options, do as they say and pull over and take the tickets, or you can try outrun
-them and shake them off your back.
+them and shake them off your back. if the police suspend your license, they will also impound
+your vehicle to the local LSPD impound, it will require money to get back.
 
 **Current Possible Traffic Violations:**
 * Using a mobile
@@ -32,10 +33,17 @@ them and shake them off your back.
 BANKING SYSTEM
 -
 
-Deposit Money, Withdraw Money and earn weekly interest in money in your account,
-The banking system also has the ability for you to go in debt which will have consequences.
-You can earn money in your bank by completing legal activities or jobs.
+Legal jobs and activities will pay you money directly into your bank account,
+You bank balance is indicated by the the number located next to the yellow
+card icon in the top right. You can use atms around the map of do mobile banking
+on your phone by calling the new maze bank contact.
 
+**Banking Features**
+* Earn money from legal jobs/activities
+* Deposit money
+* Withdraw money
+* Weekly interest
+* Debt mechanic
 
 VEHICLE PERSISTENCE SYSTEM
 -
